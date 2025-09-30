@@ -8,5 +8,15 @@
     "category": "work",
     "color": "#3b82f6",
     "created_at": "2025-09-30T19:25:19.397237"
+  },
+  {
+    "id": "8eed74ba-1df4-42c0-9104-361369d585a4",
+    "title": "Morning Workout",
+    "description": "30 minute cardio session",
+    "date": "2025-09-30",
+    "time": "07:00",
+    "category": "health",
+    "color": "#ef4444",
+    "created_at": "2025-09-30T19:26:44.226081"
   }
 ]
