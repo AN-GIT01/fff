@@ -263,7 +263,9 @@ function App() {
                 <div className="flex justify-between items-center">
                   <div>
                     <CardTitle className="text-xl text-slate-800">
-                      {format(selectedDate, 'EEEE, MMMM d')}
+                      {selectedDate && !isNaN(selectedDate.getTime()) 
+                        ? format(selectedDate, 'EEEE, MMMM d') 
+                        : 'Select a date'}
                     </CardTitle>
                     <CardDescription>{selectedDateEvents.length} events scheduled</CardDescription>
                   </div>
