@@ -169,6 +169,11 @@ function App() {
 
   // Handle date selection
   const handleDateSelect = (date) => {
+    // Validate the selected date
+    if (!date || isNaN(date.getTime())) {
+      console.error('Invalid date selected:', date);
+      return;
+    }
     setSelectedDate(date);
     loadEventsForDate(date);
   };
