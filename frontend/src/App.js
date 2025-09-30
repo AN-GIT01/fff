@@ -61,7 +61,10 @@ function App() {
   const loadEventsForDate = async (date) => {
     const dateStr = format(date, 'yyyy-MM-dd');
     try {
+      console.log('Loading events for date:', dateStr);
+      console.log('API URL:', `${API}/events/date/${dateStr}`);
       const response = await axios.get(`${API}/events/date/${dateStr}`);
+      console.log('Date events loaded:', response.data);
       setSelectedDateEvents(response.data);
     } catch (error) {
       console.error('Error loading events for date:', error);
