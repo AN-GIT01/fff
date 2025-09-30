@@ -47,7 +47,9 @@ function App() {
   // Load all events
   const loadEvents = async () => {
     try {
+      console.log('Loading events from:', `${API}/events`);
       const response = await axios.get(`${API}/events`);
+      console.log('Events loaded:', response.data);
       setEvents(response.data);
     } catch (error) {
       console.error('Error loading events:', error);
