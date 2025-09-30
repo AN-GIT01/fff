@@ -29,7 +29,11 @@ const EVENT_CATEGORIES = {
 };
 
 function App() {
-  const [selectedDate, setSelectedDate] = useState(new Date());
+  const [selectedDate, setSelectedDate] = useState(() => {
+    // Ensure we always have a valid date
+    const now = new Date();
+    return isNaN(now.getTime()) ? new Date(2025, 8, 30) : now; // Default to Sept 30, 2025 if invalid
+  });
   const [events, setEvents] = useState([]);
   const [selectedDateEvents, setSelectedDateEvents] = useState([]);
   const [isEventDialogOpen, setIsEventDialogOpen] = useState(false);
