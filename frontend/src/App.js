@@ -160,9 +160,14 @@ function App() {
   // Open event dialog for creating
   const openCreateDialog = () => {
     resetForm();
+    // Ensure selectedDate is valid before formatting
+    const dateStr = selectedDate && !isNaN(selectedDate.getTime()) 
+      ? format(selectedDate, 'yyyy-MM-dd') 
+      : format(new Date(), 'yyyy-MM-dd');
+      
     setEventForm({
       ...eventForm,
-      date: format(selectedDate, 'yyyy-MM-dd')
+      date: dateStr
     });
     setIsEventDialogOpen(true);
   };
