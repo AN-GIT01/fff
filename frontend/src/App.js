@@ -63,6 +63,13 @@ function App() {
 
   // Load events for selected date
   const loadEventsForDate = async (date) => {
+    // Validate date before formatting
+    if (!date || isNaN(date.getTime())) {
+      console.error('Invalid date provided to loadEventsForDate:', date);
+      setSelectedDateEvents([]);
+      return;
+    }
+    
     const dateStr = format(date, 'yyyy-MM-dd');
     try {
       console.log('Loading events for date:', dateStr);
