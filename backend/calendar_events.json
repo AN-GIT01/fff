@@ -28,5 +28,15 @@
     "category": "work",
     "color": "#3b82f6",
     "created_at": "2025-09-30T19:26:53.917266"
+  },
+  {
+    "id": "89500bce-4245-40ad-9d9d-f47844a2b509",
+    "title": "Evening Study",
+    "description": "React development tutorial",
+    "date": "2025-09-30",
+    "time": "19:00",
+    "category": "education",
+    "color": "#8b5cf6",
+    "created_at": "2025-09-30T19:27:05.017898"
   }
 ]
