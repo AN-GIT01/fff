@@ -189,6 +189,9 @@ function App() {
 
   // Check if date has events
   const dateHasEvents = (date) => {
+    if (!date || isNaN(date.getTime())) {
+      return false;
+    }
     const dateStr = format(date, 'yyyy-MM-dd');
     return events.some(event => event.date === dateStr);
   };
